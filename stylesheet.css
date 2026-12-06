@@ -36,3 +36,18 @@ make-wrap{
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
+h3.pub-category {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0 10px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #003399;
+    font-size: 1.1em;
+    font-weight: bold;
+    line-height: 1.5;
+    letter-spacing: 0;
+}
