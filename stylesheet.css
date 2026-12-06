@@ -37,17 +37,46 @@ make-wrap{
     text-overflow: ellipsis;
 }
 
+/* Publication category headings */
 h3.pub-category {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin: 22px 0 10px;
+    gap: 8px;
+    margin: 10px 0 4px;
     padding: 0;
-    border: 0;
-    background: transparent;
     color: #003399;
     font-size: 1.1em;
     font-weight: bold;
-    line-height: 1.5;
-    letter-spacing: 0;
+    line-height: 1.2;
+}
+
+/* Left vertical accent */
+h3.pub-category::before {
+    content: "";
+    display: block;
+    width: 3px;
+    height: 14px;
+    flex-shrink: 0;
+    background: #003399;
+    border-radius: 1px;
+}
+
+/* Right horizontal divider */
+h3.pub-category::after {
+    content: "";
+    display: block;
+    flex: 1;
+    height: 1px;
+    background: #c5cbdc;
+}
+
+/* First category */
+h3.pub-category:first-child {
+    margin-top: 0;
+}
+
+/* Publication list spacing */
+h3.pub-category + ol {
+    margin-top: 4px;
+    margin-bottom: 8px;
 }
